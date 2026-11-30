@@ -1,0 +1,4 @@
+{
+  "TELEGRAM_BOT_TOKEN": "",
+  "note": "Set this key in Apps Script Script Properties; never commit populated properties or chat IDs."
+}

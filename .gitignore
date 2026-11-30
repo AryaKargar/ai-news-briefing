@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+briefing.md
+candidates.txt
+script-properties.json
+.clasp.json
+credentials*.json
+.DS_Store
